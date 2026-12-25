@@ -1,0 +1,12 @@
+table { border-collapse: collapse; }
+th, td {
+border: 1px solid gray;
+padding: 8px 20px;
+}
+th { background-color: #4472c4; color: white; }
+
+.impaire { background-color: rgba(255, 255, 0, 0.3); }
+.paire { background-color: #dae3f3; }
+
+#sel { background-color: orange; font-weight: bold; }
+
